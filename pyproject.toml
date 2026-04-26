@@ -1,0 +1,12 @@
+[project]
+name = "sa-src-py"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "aiohttp>=3.13.5",
+    "pydantic>=2.12.5",
+    "speedruncompy>=1.0.2",
+    "srcomapi>=0.3.3",
+]

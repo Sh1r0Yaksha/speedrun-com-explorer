@@ -1,0 +1,24 @@
+# Virtual Environment
+.venv/
+
+# Python caching
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Environment variables / Secrets
+.env
+.env.local
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
